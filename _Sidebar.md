@@ -1,0 +1,7 @@
+* [DevOps](https://github.com/seeren-training/DevOps/wiki/01)
+* [Git et Workflow](https://github.com/seeren-training/DevOps/wiki/02)
+* [Les Packages Managers](https://github.com/seeren-training/DevOps/wiki/03)
+* [Les Tests Unitaires](https://github.com/seeren-training/DevOps/wiki/04)
+* [L'Intégration continue](https://github.com/seeren-training/DevOps/wiki/05)
+* [La Livraison continue](https://github.com/seeren-training/DevOps/wiki/06)
+* [Le Déploiement continue](https://github.com/seeren-training/DevOps/wiki/07)
